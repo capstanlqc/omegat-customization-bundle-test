@@ -83,7 +83,7 @@ ${targetText}</ext_tmx_match_template>
     <scripts_quick_1>check_rules.groovy</scripts_quick_1>
     <scripts_quick_10>goto_next_rep_inprj.groovy</scripts_quick_10>
     <scripts_quick_11>goto_next_rep_ingrp.groovy</scripts_quick_11>
-    <scripts_quick_12>updateConfigBundle.groovy</scripts_quick_12>
+    <scripts_quick_12>goto_next_alternative.groovy</scripts_quick_12>
     <scripts_quick_2>write_project2excel.groovy</scripts_quick_2>
     <scripts_quick_3>adapt_tags_to_match_target.groovy</scripts_quick_3>
     <scripts_quick_4>strip_bidi_marks.groovy</scripts_quick_4>
